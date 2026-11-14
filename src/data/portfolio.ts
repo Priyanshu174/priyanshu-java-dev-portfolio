@@ -21,8 +21,8 @@ export const profile = {
 };
 
 export const resume = {
-  url: "https://drive.google.com/file/d/1067Tzg3_Tb76bVxp24YO2oyhbcN32gUl/view?usp=sharing",
-  downloadUrl: "https://drive.google.com/uc?export=download&id=1067Tzg3_Tb76bVxp24YO2oyhbcN32gUl",
+  url: "https://drive.google.com/file/d/12sWg2nLmPKM7CWiLO1Wh0I0n9wxF-T9b/view?usp=sharing",
+  downloadUrl: "https://drive.google.com/uc?export=download&id=12sWg2nLmPKM7CWiLO1Wh0I0n9wxF-T9b",
   fileName: "Priyanshu_Sharma_Resume.pdf",
   description:
     "Professional experience, technical skills, and selected software engineering projects.",
