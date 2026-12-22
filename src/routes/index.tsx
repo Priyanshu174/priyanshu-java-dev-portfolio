@@ -20,7 +20,15 @@ import {
 import { Nav } from "@/components/portfolio/Nav";
 import { ProjectCard } from "@/components/portfolio/ProjectCard";
 import { ButtonLink, Section, Tag } from "@/components/portfolio/Section";
-import { certifications, experience, profile, resume, skills, socialLinks } from "@/data/portfolio";
+import {
+  certifications,
+  coverLetter,
+  experience,
+  profile,
+  resume,
+  skills,
+  socialLinks,
+} from "@/data/portfolio";
 import { projects } from "@/data/projects";
 import { trackSpotlight } from "@/lib/spotlight";
 
@@ -337,6 +345,15 @@ function Index() {
                   <a href={resume.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border bg-background/50 px-5 py-3 text-sm font-medium text-foreground transition-all hover:-translate-y-0.5 hover:border-primary/40 hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
                     <ExternalLink size={16} aria-hidden />
                     Preview
+                  </a>
+                  <a
+                    href={coverLetter.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border bg-background/50 px-5 py-3 text-sm font-medium text-foreground transition-all hover:-translate-y-0.5 hover:border-primary/40 hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                  >
+                    <ExternalLink size={16} aria-hidden />
+                    Cover Letter
                   </a>
                 </div>
               </>
